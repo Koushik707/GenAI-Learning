@@ -1,0 +1,9 @@
+
+    Natural language Processing (NLP)
+
+    Natural Language Processing (NLP) is a field of artificial intelligence that enables computers to understand, interpret, and 
+    generate human language both text and speech in a meaningful way. It combines techniques from linguistics, machine learning, 
+    and deep learning to bridge the gap between how humans communicate and how machines process data.
+    NLP is commonly used in applications such as chatbots, search engines, language translation, sentiment analysis, text summarization,
+    and voice assistants, helping machines interact with people in a more natural and humanlike manner.
+    

@@ -1,0 +1,12 @@
+
+     Machine learning is a branch of artificial intelligence (AI) that focuses on enabling computers to learn from data and improve their 
+     performance without being explicitly programmed for every task. Instead of following fixed rules, a machine learning system analyzes 
+     patterns in data, builds models from past examples, and uses those models to make predictions or decisions. It is commonly used in 
+     applications such as recommendation systems, image and speech recognition, fraud detection, predictive analytics, and self‑driving 
+     technologies.
+     People learn machine learning because it allows them to solve complex, real‑world problems using data and build intelligent systems 
+     that can adapt and improve over time. With the rapid growth of data across industries, machine learning skills are in high demand in 
+     fields like software engineering, data science, healthcare, finance, and artificial intelligence. Learning machine learning helps 
+     individuals develop strong analytical thinking, enables automation of tasks that are difficult to solve with traditional programming, 
+     and opens up modern career opportunities in cutting‑edge technologies such as AI, deep learning, and intelligent automation.                                       
+    

@@ -1,0 +1,46 @@
+langchain
+langchain-groq
+langchain-text-splitters
+faiss-cpu
+tiktoken
+langchain-community
+langchain-chroma
+langchain-classic
+langchain-openai
+chromadb
+sentence-transformers
+pypdf
+python-dotenv
+pymupdf
+unstructured
+pdfminer
+python-docx
+docx2txt
+unstructured[docx]
+pandas
+openpyxl
+xlrd
+jq
+matplotlib
+langchain-huggingface
+sentence-transformers
+openai-agents
+pydantic
+faiss-cpu
+youtube-transcript-api
+langchain-google-genai
+requests
+
+# Audio/Video acquisition
+yt-dlp
+pydub
+ffmpeg-python
+pyaudioop
+
+# Speech to text
+openai-whisper
+torch
+torchaudio
+
+# Translation
+deep-translator

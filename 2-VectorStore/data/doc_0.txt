@@ -1,0 +1,9 @@
+
+    Machine Learning Fundamentals
+
+    Machine learning is a field of artificial intelligence where computers learn from data instead of following fixed rules. 
+    By analyzing patterns in past data, machine learning models can make predictions or decisions and improve their accuracy as 
+    they are exposed to more data over time.
+    It is widely used in realworld applications such as recommendation systems, image and speech recognition, fraud detection, and predictive analytics,
+    especially for problems that are hard to solve with traditional programming alone.
+    

@@ -1,0 +1,10 @@
+
+    Deep Learning and Neural Networks
+
+    Neural networks are machine learning models inspired by the human brain. They are made up of interconnected nodes (neurons) 
+    that process data layer by layer to recognize patterns and make predictions. Neural networks learn by adjusting internal 
+    weights based on errors during training.
+    Deep learning is a subset of machine learning that uses deep neural networks, meaning networks with many layers. These multiple 
+    layers allow the model to automatically learn complex features from large, unstructured data like images, text, and audio, making deep 
+    learning especially powerful for tasks such as image recognition, speech recognition, and natural language processing.
+    
