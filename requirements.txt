@@ -30,17 +30,18 @@ faiss-cpu
 youtube-transcript-api
 langchain-google-genai
 requests
+langgraph
 
 # Audio/Video acquisition
-yt-dlp
-pydub
-ffmpeg-python
-pyaudioop
+# yt-dlp
+# pydub
+# ffmpeg-python
+# pyaudioop
 
 # Speech to text
-openai-whisper
-torch
-torchaudio
+# openai-whisper
+# torch
+# torchaudio
 
 # Translation
-deep-translator
+# deep-translator
